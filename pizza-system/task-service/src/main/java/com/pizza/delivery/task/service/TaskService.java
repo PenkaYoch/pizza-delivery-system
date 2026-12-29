@@ -26,7 +26,7 @@ public class TaskService {
     private final EntityManager entityManager;
 
 
-    public TaskService(TaskRepository repository, ApplicationEventPublisher events, EntityManager entityManager, PizzaOvenService ovenService, OutboxService outboxService) {
+    public TaskService(TaskRepository repository, ApplicationEventPublisher events, EntityManager entityManager, OutboxService outboxService) {
         this.repository = repository;
         this.entityManager = entityManager;
         this.events = events;
